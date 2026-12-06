@@ -1,0 +1,17 @@
+WEBSITE PORTOFOLIO HADHNA DJOHAR
+
+CARA MEMBUKA:
+1. Ekstrak file ZIP ini.
+2. Buka folder website_hana_princess.
+3. Klik dua kali file index.html.
+
+ISI:
+- Biodata dan profil.
+- Pengalaman, pendidikan, dan keahlian.
+- CV terbaru yang diunggah.
+- Sertifikat Studi Inspiratif dan Diskusi Ilmiah UAD (6 Februari 2026).
+- Foto profil yang diambil dari CV, jika berhasil diekstrak.
+
+CATATAN:
+Pratinjau PDF menyembunyikan toolbar unduh, tetapi tidak dapat menjamin file tidak bisa disimpan melalui fitur browser, tangkapan layar, atau alat pengembang.
+Untuk memublikasikan website ke internet, unggah folder ini ke layanan hosting statis seperti GitHub Pages atau Netlify.

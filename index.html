@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8ddeb">
+<title>Hadhna Djohar | Princess Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--pink:#f4b9d2;--pink2:#fdeaf2;--blue:#b9d8f4;--blue2:#eaf5ff;--ink:#39445d;--muted:#68748b;--white:#fffafd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:linear-gradient(135deg,#fff7fb,#f2f8ff);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#eaa6c7 1px,transparent 1px),radial-gradient(#a9cbed 1px,transparent 1px);background-size:34px 34px,51px 51px;background-position:0 0,17px 17px;z-index:-1}
+nav{position:sticky;top:0;z-index:10;display:flex;justify-content:center;gap:26px;padding:16px;background:#fffafde8;backdrop-filter:blur(12px);border-bottom:1px solid #f1dce8}
+nav a{color:#65728b;text-decoration:none;font-size:.9rem;font-weight:700}nav a:hover{color:#c46d9a}
+.hero{min-height:90vh;display:grid;place-items:center;padding:70px 22px 55px;text-align:center;position:relative}
+.hero-card{max-width:850px;padding:54px 36px;border:1px solid #fff;border-radius:34px;background:linear-gradient(135deg,#fff9fcf2,#f5faffed);box-shadow:0 22px 65px #9bbbd52b;position:relative}
+.crown{font-size:3rem;display:block;margin-bottom:12px;filter:drop-shadow(0 5px 5px #e9b6d0)}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;color:#a56e91;font-size:.72rem;font-weight:700}
+h1,h2,h3{font-family:'Playfair Display',serif}h1{font-size:clamp(2.7rem,7vw,5.2rem);line-height:1.04;margin:15px 0;color:#586c91}
+.hero p{max-width:630px;margin:18px auto;color:var(--muted);line-height:1.8}
+.pill{display:inline-block;padding:10px 18px;border-radius:99px;background:linear-gradient(90deg,#fbe0ec,#e2f0ff);font-size:.85rem;font-weight:700;margin-top:12px}
+.sparkle{position:absolute;color:#d99abb;font-size:1.5rem}.s1{top:18%;left:12%}.s2{right:12%;top:26%}.s3{bottom:15%;left:19%}
+section{padding:76px 22px;max-width:1080px;margin:auto}
+.section-head{text-align:center;margin-bottom:35px}.section-head .eyebrow{color:#9c83ad}.section-head h2{font-size:clamp(2rem,4vw,3rem);margin:9px 0;color:#586c91}
+.panel{background:#ffffffd9;border:1px solid #fff;border-radius:26px;padding:30px;box-shadow:0 15px 45px #9bbbd526}
+.about{display:grid;grid-template-columns:1fr 1.5fr;gap:24px;align-items:stretch}
+.profile{background:linear-gradient(150deg,#f9dce9,#e1efff);border-radius:22px;padding:28px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.avatar{width:116px;height:116px;border-radius:50%;margin:0 auto 15px;display:grid;place-items:center;background:#fff9;font-size:3.2rem;border:5px solid #fff;box-shadow:0 8px 25px #7e91b633}
+.avatar.photo{overflow:hidden;padding:0}.avatar.photo img{width:100%;height:100%;object-fit:cover}.profile h3{font-size:1.6rem;margin:5px}.profile p{font-size:.88rem;line-height:1.6;color:#64728c}
+.about-copy{line-height:1.9;color:#637087}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}
+.stat{background:linear-gradient(135deg,#fff3f8,#eef7ff);padding:16px;border-radius:16px}.stat strong{display:block;font-family:'Playfair Display';font-size:1.5rem;color:#7b80a5}.stat span{font-size:.8rem;color:#718096}
+.timeline{display:grid;gap:16px}.job{border-left:3px solid #e6b5cf;padding:5px 0 7px 20px;position:relative}.job:before{content:"";position:absolute;left:-8px;top:9px;width:13px;height:13px;border-radius:50%;background:#a9cbea;border:2px solid white}
+.job h3{font-size:1.25rem;margin:0 0 5px;color:#66799d}.job .meta{font-size:.85rem;color:#b27699;font-weight:700}.job p{line-height:1.7;color:#68748b;margin:9px 0 0}
+.edu-grid,.skill-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.edu{padding:22px;border-radius:20px;background:linear-gradient(135deg,#fff3f8,#edf6ff)}.edu h3{margin:0 0 6px;color:#64799c}.edu p{margin:0;color:#6f7a90;line-height:1.7;font-size:.92rem}
+.skill-grid{grid-template-columns:repeat(3,1fr)}.skill{padding:15px;border-radius:15px;background:#fff4f9;text-align:center;font-weight:700;color:#7584a4;font-size:.9rem}
+.viewer{overflow:hidden;border-radius:18px;background:#eaf2fb;border:1px solid #d9e6f4}.viewer iframe{display:block;width:100%;height:720px;border:0}
+.viewer-note{font-size:.82rem;color:#718096;line-height:1.6;margin-top:12px}
+.certificate-empty{text-align:center;padding:38px 20px;border:2px dashed #e7c7d9;border-radius:20px;background:#fff8fc}.certificate-empty .icon{font-size:2.4rem}.certificate-empty p{color:#758096;line-height:1.7}
+footer{text-align:center;padding:35px 20px;background:linear-gradient(90deg,#f9e1ed,#e5f2ff);color:#6b7891;font-size:.88rem}
+.btn{display:inline-block;text-decoration:none;color:#fff;background:linear-gradient(90deg,#d98eb2,#8bb9e4);padding:12px 21px;border-radius:99px;font-weight:700;margin-top:12px}
+@media(max-width:760px){nav{gap:13px;flex-wrap:wrap;padding:13px}nav a{font-size:.78rem}.hero-card{padding:40px 22px}.about{grid-template-columns:1fr}.edu-grid,.skill-grid{grid-template-columns:1fr}.panel{padding:22px}.viewer iframe{height:570px}}
+</style>
+</head>
+<body>
+<nav>
+<a href="#about">Tentang Hana</a><a href="#experience">Pengalaman</a><a href="#education">Pendidikan</a><a href="#skills">Keahlian</a><a href="#documents">Dokumen</a>
+</nav>
+<header class="hero">
+<span class="sparkle s1">✧</span><span class="sparkle s2">✦</span><span class="sparkle s3">✧</span>
+<div class="hero-card">
+<span class="crown">👑</span><div class="eyebrow">A little story of growth & dreams</div>
+<h1>Hadhna Djohar</h1>
+<p>Welcome to my little kingdom — ruang untuk mengenal perjalanan, pengalaman, dan hal-hal yang terus saya kembangkan.</p>
+<span class="pill">Graduate of Guidance & Counseling · IPK 3,82</span>
+</div>
+</header>
+
+<section id="about">
+<div class="section-head"><div class="eyebrow">01 · About me</div><h2>Tentang Hana</h2></div>
+<div class="about">
+<div class="profile"><div class="avatar photo"><img src="assets/Foto_Hana.jpg" alt="Foto Hadhna Djohar"></div><h3>Hadhna Djohar</h3><p>Lulusan Bimbingan dan Konseling<br>UHAMKA · Alumni · 2026</p></div>
+<div class="panel">
+<div class="about-copy">Hana Djohar merupakan lulusan Program Studi Bimbingan dan Konseling, FKIP Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA), dengan IPK 3,82. Memiliki pengalaman di bidang pendidikan, administrasi, pendampingan peserta didik, serta rekrutmen talenta. Menguasai komunikasi interpersonal, pengelolaan data, administrasi, dan koordinasi. Dikenal sebagai pribadi yang teliti, komunikatif, bertanggung jawab, adaptif, serta memiliki semangat untuk terus belajar dan berkembang.</div>
+<div class="stats"><div class="stat"><strong>3,82</strong><span>Indeks Prestasi Kumulatif</span></div><div class="stat"><strong>2026</strong><span>Tahun kelulusan</span></div></div>
+</div>
+</div>
+</section>
+
+<section id="experience">
+<div class="section-head"><div class="eyebrow">02 · My journey</div><h2>Pengalaman</h2></div>
+<div class="panel timeline">
+<div class="job"><h3>Talent Manager</h3><div class="meta">Superpower Media · Juli 2026 – Sekarang</div><p>Melakukan pencarian dan identifikasi calon host sesuai kriteria dan kebutuhan agensi. Melaksanakan perekrutan calon host, menjalin komunikasi selama proses rekrutmen, serta menjelaskan peluang, ketentuan, dan proses bergabung kepada calon host.</p></div>
+<div class="job"><h3>Private Tutor</h3><div class="meta">Les Privat · September 2026 – Sekarang</div><p>Memberikan pembelajaran privat sesuai kebutuhan dan kemampuan siswa. Menyesuaikan materi dan metode belajar, memantau perkembangan siswa, serta berkomunikasi dengan orang tua mengenai proses pembelajaran.</p></div>
+<div class="job"><h3>Administrative Support / Asisten Administrasi</h3><div class="meta">Universitas Prof. Dr. Hamka · Februari 2023 – Desember 2025</div><p>Mengolah dan merapikan data menggunakan Microsoft Excel, memisahkan serta mengorganisasi file dalam folder sesuai kebutuhan, dan menyelesaikan pengelolaan serta penyerahan dokumen sesuai tenggat waktu.</p></div>
+<div class="job"><h3>Mahasiswa Praktikan Bimbingan dan Konseling (PLP)</h3><div class="meta">SMK Islam PB Soedirman 2 Jakarta · Juni 2025 – November 2025</div><p>Mengumpulkan, mengolah, dan mengorganisasi data siswa serta menyusun hasil interpretasinya. Melaksanakan bimbingan kelompok, konseling individual, dan kegiatan pembelajaran.</p></div>
+<div class="job"><h3>Private Tutor</h3><div class="meta">Les Privat · Februari 2022 – Juli 2022</div><p>Memberikan pendampingan belajar privat dan membantu siswa memahami materi melalui penjelasan serta latihan.</p></div>
+</div>
+</section>
+
+<section id="education">
+<div class="section-head"><div class="eyebrow">03 · Learning path</div><h2>Pendidikan</h2></div>
+<div class="edu-grid">
+<div class="edu"><h3>S1 Bimbingan dan Konseling</h3><p>Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)<br>2022–2026<br><b>IPK 3,82</b></p></div>
+<div class="edu"><h3>SMA IPA</h3><p>PKBM Aisyah<br>Lulus 2022</p></div>
+</div>
+</section>
+
+<section id="skills">
+<div class="section-head"><div class="eyebrow">04 · What I can do</div><h2>Keahlian</h2></div>
+<div class="skill-grid">
+<div class="skill">Administrasi & Pengelolaan Data</div><div class="skill">Microsoft Excel</div><div class="skill">Data Entry & Rekapitulasi</div>
+<div class="skill">Talent Sourcing & Recruitment</div><div class="skill">Komunikasi Interpersonal</div><div class="skill">Candidate Communication</div>
+<div class="skill">Pendampingan Pembelajaran</div><div class="skill">Koordinasi & Teamwork</div><div class="skill">Time Management</div>
+<div class="skill">Problem Solving</div><div class="skill">Public Speaking</div><div class="skill">Adaptasi & Improvisasi</div>
+</div>
+</section>
+
+<section id="documents">
+<div class="section-head"><div class="eyebrow">05 · My documents</div><h2>CV & Sertifikat</h2><p style="color:#758096">Dokumen dapat dilihat langsung di halaman ini.</p></div>
+<div class="panel" style="margin-bottom:22px">
+<h3 style="color:#66799d;margin-top:0">Curriculum Vitae</h3>
+<div class="viewer"><iframe src="assets/CV_Hadhna_Djohar.pdf#toolbar=0&navpanes=0&scrollbar=1" title="CV Hadhna Djohar" oncontextmenu="return false"></iframe></div>
+<div class="viewer-note">CV ditampilkan dalam mode pratinjau. Toolbar unduh disembunyikan; perlindungan penuh terhadap penyimpanan atau tangkapan layar tidak dapat dijamin.</div>
+</div>
+<div class="panel">
+<h3 style="color:#66799d;margin-top:0">Sertifikat Seminar</h3>
+<p style="color:#68748b;line-height:1.7">Sertifikat peserta kegiatan “Studi Inspiratif dan Diskusi Ilmiah”, Program Studi Bimbingan dan Konseling, Fakultas Keguruan dan Ilmu Pendidikan, Universitas Ahmad Dahlan. Diselenggarakan pada 6 Februari 2026 di Amphitarium lantai 9, Yogyakarta.</p>
+<div class="viewer"><iframe src="assets/Sertifikat_Studi_Inspiratif_UAD.pdf#toolbar=0&navpanes=0&scrollbar=1" title="Sertifikat Studi Inspiratif dan Diskusi Ilmiah UAD" oncontextmenu="return false"></iframe></div>
+<div class="viewer-note">Sertifikat ditampilkan untuk dilihat langsung di website.</div>
+</div>
+</section>
+<footer>Made with care ♡ · Hadhna Djohar · 2026</footer>
+<script>
+document.addEventListener('contextmenu', function(e){ if(e.target.closest('.viewer')) e.preventDefault(); });
+</script>
+</body>
+</html>
